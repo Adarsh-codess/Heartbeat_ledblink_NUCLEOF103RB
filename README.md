@@ -14,7 +14,7 @@ The purpose of this project is to:
 - Understand GPIO control
 - Practice timing and non-blocking delays
 
-This is the first foundational embedded system project before moving toward **CAN bus communications**, **Autosar fundamentals**, and **real vehicle diagnostics systems.**
+This is the first foundational embedded system project before moving toward **CAN bus communications** and **real vehicle diagnostics systems.**
 
 ---
 
