@@ -34,6 +34,7 @@ _No external resistors or breadboard needed for this version._
 ## 🛠 Software Tools Required
 
 - **STM32CubeIDE**
+- **STM32CubeMX**
 - **Git (optional for version control)**
 - **OpenOCD / ST-Link drivers (included with CubeIDE)**
 
